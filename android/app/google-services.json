@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "341871686126",
+    "project_id": "jvictor-ee",
+    "storage_bucket": "jvictor-ee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341871686126:android:f22a7b02048b0473c81eff",
+        "android_client_info": {
+          "package_name": "com.example.jvictor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi984Zbd3EPdauRM0q155wypnxivV55z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:341871686126:android:d382f61795d2de49c81eff",
+        "android_client_info": {
+          "package_name": "com.jvictor.com"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDi984Zbd3EPdauRM0q155wypnxivV55z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
